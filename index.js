@@ -1,1 +1,4 @@
-console.log("Hello, World!");
+console.log("Hello, playlist!");
+for (let i = 0; i < 5; i++) {
+    console.log(`Iteration ${i + 1}`);
+}
